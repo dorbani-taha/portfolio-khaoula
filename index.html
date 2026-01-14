@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Khaoula Dorbani - Étudiante Analyste Cybersécurité">
+    <title>Khaoula Dorbani | Étudiante Analyste Cybersécurité</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-primary: #154979;
+            --bg-secondary: #688fdc;
+            --bg-card: #a1bfcb;
+            --accent-primary: #912179;
+            --accent-secondary: #fc4343;
+            --text-primary: #010b15;
+            --text-secondary: #000812;
+            --gradient: linear-gradient(135deg, #7e0606, #863636);
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            line-height: 1.6;
+        }
+
+        header {
+            background: var(--bg-secondary);
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3em;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.3em;
+            color: var(--text-secondary);
+        }
+
+        nav {
+            background: #ffffff;
+            padding: 15px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        nav a {
+            color: var(--text-primary);
+            text-decoration: none;
+            padding: 10px 20px;
+            margin: 0 5px;
+            display: inline-block;
+            transition: 0.3s;
+            border-radius: 6px;
+        }
+
+        nav a:hover {
+            background: var(--gradient);
+            color: #ffffff;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 40px 20px;
+        }
+
+        section h2 {
+            font-size: 2.2em;
+            margin-bottom: 25px;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+        }
+
+        .card,
+        .project,
+        .contact-item {
+            background: var(--bg-card);
+            padding: 25px;
+            border-radius: 14px;
+            margin: 15px 0;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        ul li {
+            padding: 10px 0;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        ul li i {
+            margin-right: 10px;
+            color: var(--accent-primary);
+            width: 20px;
+        }
+
+        .project h3 {
+            color: var(--accent-secondary);
+            margin-bottom: 10px;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .contact-item {
+            text-align: center;
+            text-decoration: none;
+            color: var(--text-primary);
+            transition: 0.3s;
+        }
+
+        .contact-item i {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .contact-item:hover {
+            transform: translateY(-6px);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: var(--bg-secondary);
+            color: var(--text-secondary);
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            nav a {
+                display: block;
+                margin: 6px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Khaoula Dorbani</h1>
+    <p><i class="fas fa-shield-alt"></i> Étudiante Analyste Cybersécurité</p>
+</header>
+
+<nav>
+    <a href="#about">À propos</a>
+    <a href="#summary">Objectif</a>
+    <a href="#education">Formation</a>
+    <a href="#skills">Compétences</a>
+    <a href="#experience">Expérience</a>
+    <a href="#projects">Projets</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>À propos de moi</h2>
+    <div class="card">
+        <p>
+            Étudiante en cybersécurité, passionnée par la protection des systèmes informatiques et l’analyse des menaces.
+            Dotée d’une formation en développement informatique, je m’intéresse particulièrement à la sécurité des applications et des réseaux.
+        </p>
+    </div>
+</section>
+
+<section id="summary">
+    <h2>Objectif Professionnel</h2>
+    <div class="card">
+        <p>
+            Développer mes compétences en cybersécurité et en analyse des systèmes afin de contribuer efficacement
+            à la protection des données et des infrastructures informatiques au sein d’un environnement professionnel stimulant.
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <h2>Formation</h2>
+    <div class="card">
+        <ul>
+            <li><i class="fas fa-check-circle"></i> Licence en Cybersécurité – En cours</li>
+            <li><i class="fas fa-check-circle"></i> Diplôme en Développement Informatique – 2022</li>
+            <li><i class="fas fa-check-circle"></i> 2016 – 2018 : Études à la Faculté des Sciences et Techniques de Beni Mellal (FST), filière MIPC</li>
+            <li><i class="fas fa-check-circle"></i> Baccalauréat Sciences Physiques – Mention Bien (2016)</li>
+        </ul>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Compétences</h2>
+    <div class="card">
+        <ul>
+            <li><i class="fas fa-network-wired"></i> Réseaux : TCP/IP, modèle OSI</li>
+            <li><i class="fas fa-shield-alt"></i> Sécurité : cybersécurité, analyse des attaques, utilisation des SIEM</li>
+            <li><i class="fas fa-server"></i> Systèmes : Windows, Linux</li>
+            <li><i class="fas fa-code"></i> Développement Web : HTML, CSS, JavaScript, PHP</li>
+            <li><i class="fas fa-file-alt"></i> Bureautique : Word, Excel, PowerPoint</li>
+        </ul>
+    </div>
+</section>
+
+<section id="experience">
+    <h2>Expérience Professionnelle</h2>
+    <div class="card">
+        <ul>
+            <li>
+                <i class="fas fa-check-circle"></i> Stage – ORMVAT<br>
+                <em>Enregistrement et gestion des données liées aux opérations effectuées sur les véhicules à l’aide d’une application dédiée.</em>
+            </li>
+            <li>
+                <i class="fas fa-check-circle"></i> Professeure d’informatique – École privée (1 an)
+            </li>
+            <li>
+                <i class="fas fa-check-circle"></i> Heures supplémentaires – Centre éducatif (1 an)<br>
+                <em>Soutien scolaire en informatique, mathématiques et arabe.</em>
+            </li>
+            <li>
+                <i class="fas fa-check-circle"></i> Professeure d’informatique – École privée (actuellement)
+            </li>
+        </ul>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projets</h2>
+    <div class="project">
+        <h3>Projet de fin d’études – Salle de sport à distance</h3>
+        <p>Développement d’une application web pour la gestion d’une salle de sport à distance.</p>
+    </div>
+    <div class="project">
+        <h3>Projets académiques</h3>
+        <p>Réalisation de plusieurs mini-projets en développement d’applications web et de sites web.</p>
+    </div>
+</section>
+
+<section id="hobbies">
+    <h2>Hobbies / Intérêts</h2>
+    <div class="card">
+        <ul>
+            <li><i class="fas fa-puzzle-piece"></i> Jeux logiques et résolution de problèmes</li>
+            <li><i class="fas fa-book"></i> Lecture en cybersécurité et nouvelles technologies</li>
+            <li><i class="fas fa-magnifying-glass"></i> Séries policières et enquêtes</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-container">
+        <a href="mailto:dorbani.khawla.20@gmail.com" class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <h3>Email</h3>
+            <p>dorbani.khawla.20@gmail.com</p>
+        </a>
+        <a href="tel:+212621208356" class="contact-item">
+            <i class="fas fa-phone"></i>
+            <h3>Téléphone</h3>
+            <p>06 21 20 83 56</p>
+        </a>
+        <a href="https://github.com/khawla" target="_blank" class="contact-item">
+            <i class="fab fa-github"></i>
+            <h3>GitHub</h3>
+            <p>github.com/khawla</p>
+        </a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 – Portfolio de Khaoula Dorbani</p>
+</footer>
+
+</body>
+</html>
+
+
+
